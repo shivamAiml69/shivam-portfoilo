@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | Shivam Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffaf7b 0%, #d76d77 100%);
+      font-family: 'Montserrat', 'Roboto', sans-serif;
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .register-card {
+      background: #fff;
+      padding: 2.5rem 2rem;
+      border-radius: 1.2rem;
+      box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+    .register-card h2 {
+      margin-bottom: 1.5rem;
+      color: #d76d77;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .register-card label {
+      display: block;
+      text-align: left;
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+      color: #333;
+      margin-top: 1rem;
+    }
+    .register-card input,
+    .register-card select,
+    .register-card textarea {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      margin-bottom: 1.1rem;
+      border: 1px solid #e0e0e0;
+      border-radius: 0.7rem;
+      font-size: 1rem;
+      transition: border-color 0.2s;
+      outline: none;
+      background: #f9f9f9;
+    }
+    .register-card input:focus,
+    .register-card select:focus,
+    .register-card textarea:focus {
+      border-color: #d76d77;
+    }
+    .register-card .hobbies-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 1.1rem;
+    }
+    .register-card .hobbies-group label {
+      margin: 0;
+      font-weight: 400;
+      color: #555;
+    }
+    .register-card .hobbies-group input[type="checkbox"] {
+      margin-right: 0.3rem;
+      accent-color: #d76d77;
+    }
+    .register-card button {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      background: linear-gradient(90deg, #ffaf7b 0%, #d76d77 100%);
+      color: #fff;
+      border: none;
+      border-radius: 0.7rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: 0.5rem;
+    }
+    .register-card button:hover {
+      background: linear-gradient(90deg, #d76d77 0%, #ffaf7b 100%);
+    }
+    .register-card .register-footer {
+      margin-top: 1.2rem;
+      font-size: 0.95rem;
+      color: #888;
+    }
+    .register-card .register-footer a {
+      color: #d76d77;
+      text-decoration: none;
+      font-weight: 600;
+      margin-left: 0.2rem;
+    }
+    @media (max-width: 450px) {
+      .register-card {
+        padding: 1.5rem 0.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="register-card">
+    <h2>Register</h2>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Create Password" required>
+
+      <label>Hobbies</label>
+      <div class="hobbies-group">
+        <label><input type="checkbox" name="hobbies" value="Reading">Reading</label>
+        <label><input type="checkbox" name="hobbies" value="Music">Music</label>
+        <label><input type="checkbox" name="hobbies" value="Sports">Sports</label>
+        <label><input type="checkbox" name="hobbies" value="Travel">Travel</label>
+        <label><input type="checkbox" name="hobbies" value="Coding">Coding</label>
+        <label><input type="checkbox" name="hobbies" value="Art">Art</label>
+      </div>
+
+      <label for="country">Country</label>
+      <select id="country" required>
+        <option value="">Select Country</option>
+        <option value="India">India</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+        <option value="Canada">Canada</option>
+        <option value="Australia">Australia</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="age">Age</label>
+      <input type="number" id="age" min="1" max="120" placeholder="Your Age" required>
+
+      <label for="bio">Short Bio</label>
+      <textarea id="bio" rows="2" placeholder="Tell us about yourself"></textarea>
+
+      <button type="submit">Register</button>
+    </form>
+    <div class="register-footer">
+      Already have an account?
+      <a href="login.html">Login</a>
+    </div>
+  </div>
+</body>
+</html>
